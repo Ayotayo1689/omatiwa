@@ -1,3 +1,4 @@
+
 // postcss.config.js (ES module syntax)
 export default {
     plugins: {
@@ -5,4 +6,3 @@ export default {
       autoprefixer: {},
     },
   };
-  
